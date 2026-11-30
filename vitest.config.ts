@@ -29,9 +29,15 @@ export default defineConfig({
         extends: true,
         test: {
           include: ['test/**/*.e2e-spec.ts'],
-          // We test against a single strapi instance.
+          // Loads the database connection for the example project.
+          setupFiles: 'dotenv/config',
+          // Compiles the typescript example project.
+          globalSetup: 'src/testing/global-setup.ts',
+          // We test against a single database.
           fileParallelism: false,
           testTimeout: 20_000,
+          // Booting strapi takes a few seconds.
+          hookTimeout: 60_000,
           name: 'e2e',
         },
       },
