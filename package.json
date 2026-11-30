@@ -37,7 +37,9 @@
     "link": "strapi-plugin watch:link",
     "lint:check": "biome check --formatter-enabled=false --linter-enabled=true --assist-enabled=true",
     "lint:write": "biome lint --write",
-    "test": "echo \"No tests setup\"",
+    "test": "vitest run --coverage --project unit",
+    "test:all": "vitest run --coverage",
+    "test:e2e": "vitest run --coverage --project e2e",
     "typecheck": "tsc --noEmit",
     "verify": "strapi-plugin verify"
   },
@@ -53,7 +55,10 @@
     "@strapi/upload": "5.65.0",
     "@strapi/utils": "5.65.0",
     "@types/node": "26.6.11",
-    "typescript": "5.9.3"
+    "@vitest/coverage-v8": "5.0.5",
+    "typescript": "5.9.3",
+    "vitest": "5.0.5",
+    "vitest-mock-extended": "5.1.1"
   },
   "peerDependencies": {
     "@strapi/sdk-plugin": "^5.4.0 || ^6.0.0",

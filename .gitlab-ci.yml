@@ -35,14 +35,24 @@ analysis-format:
 analysis-typescript:
   extends: .analysis-nodejs-typescript
 
+# Build
 build:
   extends: .build-nodejs-pnpm
 
+# Test
+test:
+  extends: .test-nodejs
+
+# Publish
 publish-preview:
   extends: .publish-nodejs-pnpm-preview
 
 publish-production:
   extends: .publish-nodejs-pnpm-production
+
+# Test - e2e
+test-e2e:
+  extends: .test-e2e-nodejs-directus
 
 # Release
 release-prepare-mr:
