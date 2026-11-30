@@ -12,7 +12,7 @@ export default defineConfig({
     environment: 'node',
     coverage: {
       reporter: ['text', 'json', 'html', 'cobertura'],
-      exclude: ['src/testing/**/*.ts', 'test/**/*.ts'],
+      exclude: ['src/testing/**/*.ts', 'test/**/*.ts', 'example/**'],
     },
     env: {
       NODE_ENV: 'test',

@@ -1,6 +1,9 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
   "extends": ["@foldland/biome-configs/base"],
+  "files": {
+    "includes": ["!example/types/generated/*"]
+  },
   "overrides": [
     {
       "includes": ["src/**"],

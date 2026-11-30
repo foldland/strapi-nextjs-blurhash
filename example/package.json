@@ -1,0 +1,47 @@
+{
+  "name": "strapi-nextjs-blurhash-example",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Example strapi project using @foldland/strapi-nextjs-blurhash. Also used by the e2e tests.",
+  "license": "BSD-3-Clause",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@foldland/strapi-nextjs-blurhash": "workspace:*",
+    "@strapi/strapi": "5.62.0",
+    "pg": "8.23.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.6",
+    "styled-components": "6.6.0"
+  },
+  "devDependencies": {
+    "@strapi/typescript-utils": "5.62.0",
+    "@types/node": "26.6.6",
+    "@types/react": "18.3.28",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.9.3"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.14.0",
+      "onFail": "download"
+    },
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "strapi": {
+    "uuid": false,
+    "telemetryDisabled": true
+  }
+}

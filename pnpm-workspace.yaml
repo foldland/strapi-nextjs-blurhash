@@ -40,6 +40,9 @@ allowBuilds:
   esbuild: false
   sharp: false
 
+packages:
+  - example
+
 # broken strapi peers
 peerDependencyRules:
   allowedVersions:
