@@ -1,1 +1,4 @@
+firstname
+healthcheck
+isready
 lifecycles

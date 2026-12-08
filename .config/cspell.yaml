@@ -7,6 +7,7 @@ enableGlobDot: false
 ignorePaths:
   - CHANGELOG.md
   - pnpm-lock.yaml
+  - example/types/generated/*
 dictionaries:
   # cspell - https://github.com/streetsidesoftware/cspell-dicts
   - "bash"
