@@ -45,13 +45,13 @@
     "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@foldland/biome-configs": "1.6.3",
     "@strapi/sdk-plugin": "6.1.1",
-    "@strapi/strapi": "5.64.0",
-    "@strapi/typescript-utils": "5.64.0",
-    "@strapi/upload": "5.64.0",
-    "@strapi/utils": "5.64.0",
+    "@strapi/strapi": "5.65.0",
+    "@strapi/typescript-utils": "5.65.0",
+    "@strapi/upload": "5.65.0",
+    "@strapi/utils": "5.65.0",
     "@types/node": "26.6.11",
     "typescript": "5.9.3"
   },
@@ -69,12 +69,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "onFail": "download"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.26.0",
       "onFail": "download"
     }
   },
