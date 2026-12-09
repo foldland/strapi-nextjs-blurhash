@@ -3,6 +3,35 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [1.2.14](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/compare/v1.2.13..v1.2.14) - 2026-12-09
+
+### 🚀 Performance
+
+- use existing thumbnail for generation - ([98a59b6](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/98a59b686ff7fb5308eb9a5d9ee6ad9ad5c08289)) - @nikolas.rimikis
+
+### 🚨 Tests
+
+- initial setup - ([e4c502b](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/e4c502b40b03586a7291252a1b5c09a22a4834c3)) - @nikolas.rimikis
+- add unit tests - ([61659a8](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/61659a8bd19cde1d3e738e5341fee0b54bb09075)) - @nikolas.rimikis
+- add e2e tests - ([792c924](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/792c924f9d71abbd06e88c0b81b02c91611fca04)) - @nikolas.rimikis
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([dc3e4fe](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/dc3e4fefa230f3a645cd46b6691f5497241c6bab)) - @renovate
+- **(deps)** lock file maintenance - ([c0c3d96](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/c0c3d9695bdb4d7178178efb42a959b48f9ccc73)) - @renovate
+- **(deps)** update all non-major dependencies - ([cc7607a](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/cc7607a3be2c2cc0c05c3fcef51874e397b22a55)) - @renovate
+- **(deps)** lock file maintenance - ([1b8c82f](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/1b8c82f6ae81f431a60f87a2cf509898994236ec)) - @renovate
+- **(deps)** update all non-major dependencies - ([be9826d](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/be9826dba6248d6dc2334f0f27e4adfb51923e79)) - @Renovate Bot
+- **(deps)** lock file maintenance - ([baa221f](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/baa221f9e7ced2174878476ebb7b310b187e1f83)) - @renovate
+- add example - ([93dead1](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/93dead123d6b16c4dc25e0bd7b05969b531a8791)) - @nikolas.rimikis
+
+#### Statistics
+- 11 commit(s) contributed to the release.
+- 16 day(s) passed between the first and last commit.
+- 11 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 23 day(s) passed between releases.
+---
 ## [1.2.13](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/compare/v1.2.12..v1.2.13) - 2026-11-16
 
 ### 🔧 Chores
@@ -10,9 +39,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** pin dependency @strapi/utils to 5.62.0 - ([2d849f4](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/2d849f4ac05049769f91d488b4836c9280c50550)) - @renovate
 - **(deps)** update all non-major dependencies - ([dfc46b2](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/dfc46b247992d4505b9a6eaf96946ab0061d627d)) - @renovate
 - **(deps)** lock file maintenance - ([a9aebbd](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/a9aebbda1022e9b8a784bf16c60e5f6650278780)) - @Renovate Bot
-
-
-
 
 #### Statistics
 - 3 commit(s) contributed to the release.
@@ -32,9 +58,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update all non-major dependencies - ([57e0443](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/57e0443d5c60e937bed0c9298f3e3a51637cae38)) - @renovate
 - **(deps)** lock file maintenance - ([f7331bd](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/f7331bd9f885314ae87d48c2b8d39e514a71ed66)) - @renovate
 
-
-
-
 #### Statistics
 - 3 commit(s) contributed to the release.
 - 5 day(s) passed between the first and last commit.
@@ -52,9 +75,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update all non-major dependencies - ([2ae53b3](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/2ae53b350f600ea0bb8bfed24f75537ef9a56b07)) - @Renovate Bot
 - **(deps)** update node.js to v26 - ([28cdfff](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/28cdfff99a6c062ff80854ccdce496fe6cb10ac3)) - @Renovate Bot
 - **(deps)** update node.js to v26 - ([2c8af83](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/2c8af83dfaa7a271ae1154b52677816a754d89dc)) - @renovate
-
-
-
 
 #### Statistics
 - 6 commit(s) contributed to the release.
@@ -80,9 +100,6 @@ All notable changes to this project will be documented in this file. See [conven
 - fix security issues - ([c0c52cd](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/c0c52cd7fabb4734279a56e3595e3d76ac544ffb)) - @nikolas.rimikis
 - expand author section - ([dd88d94](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/dd88d940d92ca2bc77f2a2b04d71803273df8482)) - @nikolas.rimikis
 
-
-
-
 #### Statistics
 - 12 commit(s) contributed to the release.
 - 47 day(s) passed between the first and last commit.
@@ -102,9 +119,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** lock file maintenance - ([e804dc1](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/e804dc1a74710741f1ff2d594fb179853de357c8)) - @renovate
 - **(deps)** update all non-major dependencies - ([663fa33](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/663fa3394cc20a3762b8d64781f414b8624599dd)) - @renovate
 - widen dependency ranges - ([58580cd](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/58580cd0c7a74a4e4a8a2e242fd9e6f336b9a897)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 8 commit(s) contributed to the release.
@@ -131,9 +145,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** lock file maintenance - ([18b8174](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/18b81748d862a8c0baaa5c3571d5c9ab750e17d4)) - @renovate
 - add keywords to package.json - ([4b2230b](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/4b2230ba16614bd91e6ec61474c0de5ee088db40)) - @nikolas.rimikis
 
-
-
-
 #### Statistics
 - 7 commit(s) contributed to the release.
 - 1 day(s) passed between the first and last commit.
@@ -152,9 +163,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependencies - ([c1573a0](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/c1573a0d0a595c95206e9b4ca62be733e1a210f9)) - @nikolas.rimikis
 - **(deps)** lock file maintenance - ([bb7f53c](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/bb7f53c1b5a2c10b4926d73565898667b378c482)) - @renovate
 - make ready for public release - ([1627dc9](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/1627dc9009dc5f085d80a72cf370da51082905ba)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 7 commit(s) contributed to the release.
@@ -199,9 +207,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update strapi monorepo to v5.50.0 - ([558283d](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/558283d8c667fe91df23355ca05e2bc7e86bb60e)) - @renovate
 - **(deps)** lock file maintenance - ([3a17937](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/3a179376a980a457734e1930276513f42bda3c83)) - @renovate
 
-
-
-
 #### Statistics
 - 31 commit(s) contributed to the release.
 - 49 day(s) passed between the first and last commit.
@@ -220,9 +225,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependency @types/node to v24.12.3 - ([0393841](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/0393841e14ef7d7a08974e5bc750b0eaf3979152)) - @renovate
 - **(deps)** lock file maintenance - ([8b695c8](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/8b695c89fba128baa82ae4747bafa03b231d28d9)) - @renovate
 - add devcontainer lockfile - ([b4aa4e9](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/b4aa4e9472ad43324be2dd730095aa7e9d33b074)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 4 commit(s) contributed to the release.
@@ -266,8 +268,7 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @nikolas.rimikis made their first contribution 
+* @nikolas.rimikis made their first contribution
 
 #### Statistics
 - 25 commit(s) contributed to the release.
@@ -295,9 +296,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependency tools/shared-pipelines to v6 - ([04153d1](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/04153d1bc4b0ac7e0f060821bee0f4e401d3c43a)) - @renovate
 - **(deps)** lock file maintenance - ([aaaaee7](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/aaaaee7bd16a7d07571df788c8c9417690fb12a3)) - @renovate
 
-
-
-
 #### Statistics
 - 14 commit(s) contributed to the release.
 - 23 day(s) passed between the first and last commit.
@@ -319,9 +317,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependency @debacode-public/biome-configs to v1 - ([be2322d](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/be2322d9ef764ff368abbc66fd8ec98b97eb457f)) - @renovate
 - **(deps)** lock file maintenance - ([4090037](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/4090037d0c9701bf65c95e5b9f5157ae7a4fadca)) - @renovate
 - fix security warnings - ([100adfa](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/100adfad2d88a2b355c0817b8e50fc54b26f62bb)) - @Nikolas Rimikis
-
-
-
 
 #### Statistics
 - 10 commit(s) contributed to the release.
@@ -345,9 +340,6 @@ All notable changes to this project will be documented in this file. See [conven
 
 - update deps fixing CVEs - ([cc36725](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/cc36725b21e885426d4cb33d0f4f1ea9f212534f)) - @Nikolas Rimikis
 
-
-
-
 #### Statistics
 - 4 commit(s) contributed to the release.
 - 0 day(s) passed between the first and last commit.
@@ -360,9 +352,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### ✨ New Features & Improvements
 
 - loosen config types - ([59b2d5d](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/59b2d5d3ee8838f4574647dfb212ea3fbab254f1)) - @Nikolas Rimikis
-
-
-
 
 #### Statistics
 - 1 commit(s) contributed to the release.
@@ -385,9 +374,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### 🚀 Performance
 
 - improve image loading - ([03788cd](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/03788cdcf18de6efd858382407f2b190630706a1)) - @Nikolas Rimikis
-
-
-
 
 #### Statistics
 - 4 commit(s) contributed to the release.
@@ -433,9 +419,8 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @renovate made their first contribution 
-* @Renovate Bot made their first contribution 
+* @renovate made their first contribution
+* @Renovate Bot made their first contribution
 
 #### Statistics
 - 22 commit(s) contributed to the release.
@@ -451,9 +436,6 @@ All notable changes to this project will be documented in this file. See [conven
 - enforce pnpm minimum release age - ([c9b9771](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/c9b97718c4ecd4b498c6aefc6df3090e726519c1)) - @Nikolas Rimikis
 - stack overflow - ([6cc95cc](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/6cc95cc1318c2912373b34a9229b278f154133dd)) - @Nikolas Rimikis
 
-
-
-
 #### Statistics
 - 2 commit(s) contributed to the release.
 - 1 day(s) passed between the first and last commit.
@@ -465,8 +447,7 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @Release Magician 🪄 made their first contribution 
+* @Release Magician 🪄 made their first contribution
 
 #### Statistics
 - 0 commit(s) contributed to the release.
