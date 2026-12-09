@@ -83,6 +83,23 @@ describe('bootstrap', () => {
       expect(data).toHaveProperty('blurhash', 'data:image/webp;base64,AAAA')
     })
 
+    it('generates the blurhash from the thumbnail when available', async () => {
+      const { subscription, service } = await setup()
+      const data = {
+        id: 1,
+        url: '/uploads/image.png',
+        mime: 'image/png',
+        formats: { thumbnail: { url: '/uploads/thumbnail_image.png' } },
+      }
+
+      await subscription.beforeCreate({ params: { data: data } })
+
+      expect(service.generate).toHaveBeenCalledWith(
+        '/uploads/thumbnail_image.png'
+      )
+      expect(data).toHaveProperty('blurhash', 'data:image/webp;base64,AAAA')
+    })
+
     it.each([
       ['no data', undefined],
       ['no url', { id: 1, mime: 'image/png' }],
