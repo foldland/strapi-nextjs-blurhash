@@ -3,7 +3,7 @@ import type { Core } from '@strapi/types'
 import type { File } from '@strapi/upload/dist/server/src/types.d.ts'
 import sharp from 'sharp'
 import type { PluginConfig } from '../config/schema.ts'
-import { supportedMimeTypes } from '../utils.ts'
+import { getBlurSourceUrl, supportedMimeTypes } from '../utils.ts'
 
 const blurhash = ({ strapi }: { strapi: Core.Strapi }) => ({
   generate: async (url: string): Promise<string | undefined> => {
@@ -56,7 +56,7 @@ const blurhash = ({ strapi }: { strapi: Core.Strapi }) => ({
     const images: Array<Partial<File>> = await strapi.db
       .query('plugin::upload.file')
       .findMany({
-        select: ['id', 'url'],
+        select: ['id', 'url', 'formats'],
         where: {
           mime: supportedMimeTypes,
           blurhash: config.regenerateOnStart
@@ -79,11 +79,11 @@ const blurhash = ({ strapi }: { strapi: Core.Strapi }) => ({
     for (let i = 0; i < images.length; i += chunkSize) {
       const chunk = images
         .slice(i, i + chunkSize)
-        .map(async ({ id, url }: Partial<File>) => {
-          const blurhash = await service.generate(url)
+        .map(async (image: Partial<File>) => {
+          const blurhash = await service.generate(getBlurSourceUrl(image))
 
           await strapi.db.query('plugin::upload.file').update({
-            where: { id: id },
+            where: { id: image.id },
             data: {
               blurhash: blurhash,
             },

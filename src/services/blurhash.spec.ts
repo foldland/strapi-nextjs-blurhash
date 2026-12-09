@@ -130,10 +130,14 @@ describe('blurhash service', () => {
   })
 
   describe('generateMissing', () => {
-    const images = [
+    const images: Array<{
+      id: number
+      url: string
+      formats?: { thumbnail?: { url: string } } | null
+    }> = [
       { id: 1, url: '/uploads/1.png' },
-      { id: 2, url: '/uploads/2.png' },
-      { id: 3, url: '/uploads/3.png' },
+      { id: 2, url: '/uploads/2.png', formats: null },
+      { id: 3, url: '/uploads/3.png', formats: {} },
     ]
 
     const setupGenerateMissing = (options: MockStrapiOptions = {}) => {
@@ -155,7 +159,7 @@ describe('blurhash service', () => {
 
       expect(mock.db.query).toHaveBeenCalledWith('plugin::upload.file')
       expect(query.findMany).toHaveBeenCalledWith({
-        select: ['id', 'url'],
+        select: ['id', 'url', 'formats'],
         where: {
           mime: supportedMimeTypes,
           blurhash: { $null: true },
@@ -174,7 +178,7 @@ describe('blurhash service', () => {
       await service.generateMissing()
 
       expect(query.findMany).toHaveBeenCalledWith({
-        select: ['id', 'url'],
+        select: ['id', 'url', 'formats'],
         where: {
           mime: supportedMimeTypes,
           blurhash: {},
@@ -201,6 +205,27 @@ describe('blurhash service', () => {
           data: { blurhash: `blur:${url}` },
         })
       }
+    })
+
+    it('generates from the thumbnail when available', async () => {
+      const { service, query, pluginService } = setupGenerateMissing()
+      query.findMany.mockResolvedValue([
+        {
+          id: 4,
+          url: '/uploads/4.png',
+          formats: { thumbnail: { url: '/uploads/thumbnail_4.png' } },
+        },
+      ])
+
+      await service.generateMissing()
+
+      expect(pluginService.generate).toHaveBeenCalledWith(
+        '/uploads/thumbnail_4.png'
+      )
+      expect(query.update).toHaveBeenCalledWith({
+        where: { id: 4 },
+        data: { blurhash: 'blur:/uploads/thumbnail_4.png' },
+      })
     })
 
     it('processes images in chunks of generationChunkSize', async () => {

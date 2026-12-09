@@ -1,7 +1,7 @@
 import type { Core } from '@strapi/types'
 import type { File } from '@strapi/upload/dist/server/src/types.d.ts'
 import type { PluginConfig } from './config/schema.ts'
-import { supportedMimeTypes } from './utils.ts'
+import { getBlurSourceUrl, supportedMimeTypes } from './utils.ts'
 
 type Subscriber = Parameters<Core.Strapi['db']['lifecycles']['subscribe']>[0]
 // biome-ignore lint/suspicious/noExplicitAny: that's how types work
@@ -28,10 +28,11 @@ const bootstrap = async ({ strapi }: { strapi: Core.Strapi }) => {
       return
     }
 
+    const sourceUrl = getBlurSourceUrl(photo)
     strapi.log.debug(
-      `blurhash: generating blur for id: ${photo.id} - url: ${photo.url}`
+      `blurhash: generating blur for id: ${photo.id} - url: ${sourceUrl}`
     )
-    photo.blurhash = await service.generate(photo.url)
+    photo.blurhash = await service.generate(sourceUrl)
   }
 
   strapi.log.debug(
