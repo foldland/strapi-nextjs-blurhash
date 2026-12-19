@@ -3,6 +3,25 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [1.2.15](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/compare/v1.2.14..v1.2.15) - 2026-12-19
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([e787b44](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/e787b4448f0f4e810393f13bbb4c0ea1579d39a0)) - @Renovate Bot
+- **(deps)** update docker.io/postgres docker tag to v19 - ([9afa63c](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/9afa63cd0dbc5b90672656ad46c2b4b5a57668f4)) - @renovate
+- **(deps)** update dependency vitest-mock-extended to v6 - ([c9cb0c2](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/c9cb0c2567c8665a8433210a274b75aeeecdcb68)) - @renovate
+
+### ⚙️ Miscellaneous
+
+- update renovate presets - ([8e239fc](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/8e239fc9529cad1ab4888d8b9ec8d3f46dc0d019)) - @Nikolas Rimikis
+
+#### Statistics
+- 4 commit(s) contributed to the release.
+- 0 day(s) passed between the first and last commit.
+- 4 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 10 day(s) passed between releases.
+---
 ## [1.2.14](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/compare/v1.2.13..v1.2.14) - 2026-12-09
 
 ### 🚀 Performance
