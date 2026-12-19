@@ -4,7 +4,6 @@
     "https://renovate-presets.foldland.io/v3.24.0/languages/default.json",
     "https://renovate-presets.foldland.io/v3.24.0/languages/nodejs.json",
     "https://renovate-presets.foldland.io/v3.24.0/presets/library.json",
-    "https://renovate-presets.foldland.io/v3.24.0/presets/nodejs-pnpm.json",
-    "schedule:earlyMondays"
+    "https://renovate-presets.foldland.io/v3.24.0/presets/nodejs-pnpm.json"
   ]
 }
