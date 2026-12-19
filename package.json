@@ -59,7 +59,7 @@
     "dotenv": "18.0.10",
     "typescript": "5.9.3",
     "vitest": "5.1.2",
-    "vitest-mock-extended": "5.1.1"
+    "vitest-mock-extended": "6.0.1"
   },
   "peerDependencies": {
     "@strapi/sdk-plugin": "^5.4.0 || ^6.0.0",

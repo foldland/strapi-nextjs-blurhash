@@ -237,8 +237,8 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(vite@6.4.6)
       vitest-mock-extended:
-        specifier: 5.1.1
-        version: 5.1.1(typescript@5.9.3)(vitest@5.1.2)
+        specifier: 6.0.1
+        version: 6.0.1(typescript@5.9.3)(vitest@5.1.2)
 
 packages:
 
@@ -7772,8 +7772,8 @@ packages:
       yaml:
         optional: true
 
-  vitest-mock-extended@5.1.1:
-    resolution: {integrity: sha512-k5Ji2+t4+nsdepXeakCkilyKydtgaULtP0HsjwQGIZsYr5hDTqrwCtC0+Sh0YBKUS7cY/Wxplf7SVjcZstTIMQ==}
+  vitest-mock-extended@6.0.1:
+    resolution: {integrity: sha512-tsyqBqOascdCkcWTA7YvDKRmk4KPhvpY0FyfbO+bCSPrbRwfsHbw7O4VcpL9kODlrW2o4qahNNjEchoW4FrwRw==}
     peerDependencies:
       typescript: 3.x || 4.x || 5.x || 6.x || 7.x
       vitest: '>=4.0.0'
@@ -16342,7 +16342,7 @@ snapshots:
       lightningcss: 1.32.0
       terser: 5.51.4
 
-  vitest-mock-extended@5.1.1(typescript@5.9.3)(vitest@5.1.2):
+  vitest-mock-extended@6.0.1(typescript@5.9.3)(vitest@5.1.2):
     dependencies:
       ts-essentials: 10.2.1(typescript@5.9.3)
       typescript: 5.9.3
