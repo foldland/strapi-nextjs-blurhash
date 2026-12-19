@@ -1,2 +1,5 @@
-# braces <=3.0.3 stack exhaustion, no patched release (https://github.com/micromatch/braces/issues/70).
-CVE-2026-93687 exp:2027-01-06
+# zod <4.6.6 memory exhaustion, strapi uses an old koa-body dependency
+CVE-2023-54404 exp:2027-01-06
+
+# react-router <7.18.3 Polynomial-time ReDoS, strapi uses react-router v6 dependency
+CVE-2026-139998 exp:2027-01-06

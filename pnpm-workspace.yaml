@@ -4,6 +4,7 @@ minimumReleaseAgeExclude:
   - "@foldland/*"
   - "@strapi/*"
   # security maintenance
+  - node@26.15.1
 
 registries:
   default: https://registry.npmjs.org/
@@ -48,10 +49,3 @@ peerDependencyRules:
   allowedVersions:
     codemirror: 5.65.21
     date-fns: 2.30.0
-
-overrides:
-  dompurify@<3.5.0: ^3.5.0
-  minimatch@>=11.0.0 <=11.0.6: ^11.0.7
-  react-router@>=6.0.0 <7.18.3: ^7.18.3
-  tar@<8.0.2: ^8.0.2
-  ws@>=8.0.0 <8.23.0: ^8.23.0
