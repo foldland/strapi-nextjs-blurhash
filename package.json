@@ -44,21 +44,21 @@
     "verify": "strapi-plugin verify"
   },
   "dependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@foldland/biome-configs": "1.6.3",
+    "@biomejs/biome": "2.6.11",
+    "@foldland/biome-configs": "1.7.1",
     "@strapi/sdk-plugin": "6.1.1",
-    "@strapi/strapi": "5.65.0",
-    "@strapi/typescript-utils": "5.65.0",
-    "@strapi/upload": "5.65.0",
-    "@strapi/utils": "5.65.0",
-    "@types/node": "26.6.11",
-    "@vitest/coverage-v8": "5.0.5",
+    "@strapi/strapi": "5.67.0",
+    "@strapi/typescript-utils": "5.67.0",
+    "@strapi/upload": "5.67.0",
+    "@strapi/utils": "5.67.0",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
     "dotenv": "18.0.10",
     "typescript": "5.9.3",
-    "vitest": "5.0.5",
+    "vitest": "5.1.2",
     "vitest-mock-extended": "5.1.1"
   },
   "peerDependencies": {
@@ -75,12 +75,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.14.0",
+      "version": "26.15.1",
       "onFail": "download"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.29.0",
       "onFail": "download"
     }
   },
