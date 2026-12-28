@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [1.2.16](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/compare/v1.2.15..v1.2.16) - 2026-12-28
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([04e1d11](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/04e1d111a0f463f057bca0e3dbd306cc7c95b0be)) - @renovate
+- **(deps)** lock file maintenance - ([b13e006](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/b13e0069165e48fdcacaa035fa82cd93133bdd9a)) - @renovate
+- **(deps)** update all non-major dependencies - ([f7f25a4](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/f7f25a4a4359c87f53488303c9cb587a388c728b)) - @Renovate Bot
+- **(deps)** lock file maintenance - ([ca73e3d](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/commit/ca73e3df854672ecc7510739ca332b37c505b880)) - @renovate
+
+#### Statistics
+- 4 commit(s) contributed to the release.
+- 7 day(s) passed between the first and last commit.
+- 4 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 9 day(s) passed between releases.
+---
 ## [1.2.15](https://gitlab.fold.land/tools/strapi-nextjs-blurhash/compare/v1.2.14..v1.2.15) - 2026-12-19
 
 ### 🔧 Chores
