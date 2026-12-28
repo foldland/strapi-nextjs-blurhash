@@ -3,3 +3,7 @@ CVE-2023-54404 exp:2027-01-06
 
 # react-router <7.18.3 Polynomial-time ReDoS, strapi uses react-router v6 dependency
 CVE-2026-139998 exp:2027-01-06
+
+# domutils <4.0.2 memory & CPU exhaustion, strapi (transitively) uses domutils 2
+CVE-2026-145164 exp:2027-01-06
+CVE-2026-145165 exp:2027-01-06
